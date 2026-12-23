@@ -1,6 +1,51 @@
 {
-  "versionCode": 177,
-  "versionName": "1.77",
-  "apkUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.77/app-release.apk",
-  "sha256": "0a4e8dfd255c7d4628dc4fd85202f3f305ce74d068b2cc1c654504e66f4048b0"
+  "versionCode": 180,
+  "versionName": "1.80",
+  "apkUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/app-release.apk",
+  "sha256": "c93865226a12a7daf26d158b2571864d58042cbdda643e6403be3ae46390ac2a",
+  "apkSize": 145347888,
+  "history": [
+    {
+      "versionCode": 177,
+      "versionName": "1.77",
+      "apkUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.77/app-release.apk",
+      "sha256": "0a4e8dfd255c7d4628dc4fd85202f3f305ce74d068b2cc1c654504e66f4048b0",
+      "apkSize": 145248542
+    }
+  ],
+  "delta": {
+    "format": 1,
+    "baseVersionCode": 177,
+    "baseSha256": "0a4e8dfd255c7d4628dc4fd85202f3f305ce74d068b2cc1c654504e66f4048b0",
+    "manifestUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta.json",
+    "manifestSize": 482666,
+    "manifestSha256": "7a17955769ed3a628cbc07f3055a14bd748524f29a9149d4cc83c494fac2edd1",
+    "payloadUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta.bin",
+    "payloadSize": 4216112,
+    "payloadSha256": "07abc4882311ab40e0628db28c96041bf3f611df479259b1fc04ce5fea7ce861"
+  },
+  "deltas": [
+    {
+      "format": 1,
+      "baseVersionCode": 178,
+      "baseSha256": "1dc02811d0b0718aa3f39bf71c41cd5096bc88cba3fd63eed36ea999af7245fc",
+      "manifestUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta-from-178.json",
+      "manifestSize": 482666,
+      "manifestSha256": "5dea78b5bd91960a5f60c84b0d74d18de87d8c7ba5d1f85f812d16abded34a5c",
+      "payloadUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta-from-178.bin",
+      "payloadSize": 4216112,
+      "payloadSha256": "07abc4882311ab40e0628db28c96041bf3f611df479259b1fc04ce5fea7ce861"
+    },
+    {
+      "format": 1,
+      "baseVersionCode": 179,
+      "baseSha256": "f25b016aa64377c6f13bcb32aff612191765cec07b5952ef312e23fcb81934ff",
+      "manifestUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta-from-179.json",
+      "manifestSize": 242441,
+      "manifestSha256": "af5b37a6884e4737f74718b2b7e7e2d4cc6774de9599fd4c57184856f10622e6",
+      "payloadUrl": "https://github.com/nurullahkaya13-max/Nuzeliyu-Updates/releases/download/v1.80/delta-from-179.bin",
+      "payloadSize": 251184,
+      "payloadSha256": "b6e2e287ab1219fd5ed68de199c4c8ca84d646e441f8f937a31d32e798e54819"
+    }
+  ]
 }
